@@ -35,11 +35,12 @@ date: "2026-11-09"
 
 運営者がふだん使っている手挽きは、タイムモア栗子 S3 です。1回に約30gを挽き、2〜3杯分になります。
 
-公式の説明で、選ぶときに見てほしいところは次の3つです。
+公式の説明で、選ぶときに見てほしいところは次の4つです。
 
 - 挽き目は外側のダイヤルで変えます。米国公式は 1クリック 0.015mm、1周 90クリックと書いています
 - ハンドルは折りたためます
 - ベアリングの許容差を、標準の 7μm から 5μm にした、と公式が説明しています
+- 豆を入れる部分は最大約30gです
 
 使っている様子と公式の仕様は[タイムモア栗子 S3 のページ](/articles/timemore-chestnut-s3/)にあります。
 
@@ -86,16 +87,9 @@ date: "2026-11-09"
 - **スケール**：TIMEMORE Black Mirror Basic 2.0（[ハンドドリップの道具の選び方](/articles/hand-drip-gear-guide/)）。[TIMEMORE Black Mirror Basic 2.0 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B07YCSF8VP?tag=stocknotelife-22)
 - **サーバー**：HARIO V60 レンジサーバー。熱湯・電子レンジ・食洗機に対応の印があります（[コーヒーサーバーの選び方](/articles/coffee-server-guide/)）。[HARIO V60 レンジサーバー を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B001O0LCPW?tag=stocknotelife-22)
 
+選び方は[はかり](/articles/coffee-scale-guide/)・[ケトル](/articles/drip-kettle-guide/)・[サーバー](/articles/coffee-server-guide/)・[ドリッパー](/articles/coffee-dripper-comparison/)の記事にまとめました。
+
 セールの対象と在庫は、Amazon の商品ページでご確認ください。
-
-## ミル以外の道具の選び方
-
-ミル以外の道具は、セールの対象になることがあります。買う前に、選び方の記事で見るポイントを確かめてください。
-
-- **はかり**：[コーヒースケールの選び方](/articles/coffee-scale-guide/)。豆とお湯を量って味を安定させる道具で、0.1g・タイマー・防水で比べます
-- **ケトル**：[ドリップケトルおすすめの選び方](/articles/drip-kettle-guide/)。お湯を細く、狙った場所に注ぐための、細口・温度調整・容量の見方です
-- **サーバー**：[コーヒーサーバーおすすめの選び方](/articles/coffee-server-guide/)。ドリッパーの下で抽出液を受ける容器を、杯数・電子レンジ対応・口の形で比べます
-- **ドリッパー**：[コーヒードリッパー比較](/articles/coffee-dripper-comparison/)。円すい・台形・ウェーブ型の違いと、形と穴の数で変わるお湯の抜け方です
 
 ## 手挽き以外を探している人へ
 
