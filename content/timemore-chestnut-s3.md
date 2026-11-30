@@ -5,7 +5,19 @@ category: "mill"
 date: "2026-11-04"
 ---
 
-いつもの豆が苦いとき、まず見直すのは挽き目です。運営者がふだん使っている手挽き、タイムモア栗子 S3（Chestnut S3）は、1回に約30gを挽いて2〜3杯分。電動で一気に挽きたい人には向きません。豆の量をそろえるなら[コーヒースケールの選び方](/articles/coffee-scale-guide/)です。軽く回したいなら、[エペイオス Essence Go](/articles/epeios-essence-go/)も見てください。
+<aside class="article-picks" aria-label="おすすめ結論">
+<h2>おすすめ結論</h2>
+<ul>
+<li><strong>結論</strong>：運営者がふだん使っている手挽きは、この栗子 S3です。1回に約30gを挽いて2〜3杯分にしています</li>
+<li><strong>向く人</strong>：2〜3杯分をまとめて挽きたい方</li>
+<li><strong>向かない人</strong>：電動で一気に挽きたい方</li>
+</ul>
+<div class="cta-after-table">
+<a href="https://www.amazon.co.jp/dp/B0CMZCK9PR?tag=stocknotelife-22" class="buy-link">タイムモア 栗子 S3 を Amazon で見る（広告）</a>
+</div>
+</aside>
+
+いつもの豆が苦いとき、まず見直すのは挽き目です。豆の量をそろえるなら[コーヒースケールの選び方](/articles/coffee-scale-guide/)です。軽く回したいなら、[エペイオス Essence Go](/articles/epeios-essence-go/)も見てください。
 
 Amazon ブラックフライデー（12/7まで）で選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
 
