@@ -16,6 +16,15 @@ date: "2026-11-09"
 <p><a href="https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9F%E3%83%AB+%E6%89%8B%E6%8C%BD%E3%81%8D&tag=stocknotelife-22">手挽きミルを Amazon で探す（広告）</a></p>
 </aside>
 
+<aside class="article-picks" aria-label="まず豆から試す">
+<h2>まず豆から試す</h2>
+<p>ミルを決める前に、豆から試す方法もあります。珈琲きゃろっとには、400g（200g×2）のお試しセットが税込2,138円（送料込み）であります。運営者は、2025年3月から1年契約の定期便を利用しました。美味しかったです。お試しセット自体は運営者は飲んでいません。中身は、ボタンの先の公式ページで確認してください。</p>
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEQHR+383LAA+2CG0+5YJRM" class="buy-link">珈琲きゃろっとのお試しセットを見る（広告）</a>
+</div>
+<p>定期便の条件と口コミは、[珈琲きゃろっとの評判と定期便の口コミ](/articles/coffee-carrot-review/)にまとめました。</p>
+</aside>
+
 ## 迷ったらこの3つ
 
 セールで迷ったら、まずこの3つから選んでください。値段はAmazonのページで確かめてください。
