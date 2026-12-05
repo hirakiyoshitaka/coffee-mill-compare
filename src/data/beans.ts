@@ -25,6 +25,10 @@ export type BeanShop = {
   /** Amazonアソシエイト（tag=stocknotelife-22）のURL。空ならボタンを出さない */
   amazonUrl?: string;
   summary: string;
+  /** 検索用の題。未設定なら name（＋地域）を使う */
+  metaTitle?: string;
+  /** 検索用の説明。未設定なら summary を使う */
+  metaDescription?: string;
   story: string[];
   roasting: string[];
   selection: string[];
@@ -44,6 +48,9 @@ export const beanShops: BeanShop[] = [
     a8Label: "お試しセットを見る",
     rakutenUrl: "",
     summary: "注文を受けてから、国際的な資格を持つロースターが焙煎する店です。",
+    metaTitle: "珈琲きゃろっと 口コミ｜定期便を約1年使った感想",
+    metaDescription:
+      "珈琲きゃろっと 口コミ。運営者は2025年3月から1年契約の定期便を使い、美味しかったです。購入ボタンはお試しセットで、お試しセットは飲んでいません。",
     ownerExperience: [
       "私は、定期便「くるべさ」を約1年続けました。美味しかったです。",
       "上の購入ボタンは、お試しセットです。定期便の申し込みページではありません。まずはお試しセットから見てください。私はお試しセットを飲んでいません。",
