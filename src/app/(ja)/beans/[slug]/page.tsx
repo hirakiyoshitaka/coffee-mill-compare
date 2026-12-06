@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!shop) return {};
   const place = [shop.area, shop.company].filter(Boolean).join("・");
   return pageMeta({
-    title: place ? `${shop.name}（${place}）` : shop.name,
-    description: shop.summary,
+    title: shop.metaTitle ?? (place ? `${shop.name}（${place}）` : shop.name),
+    description: shop.metaDescription ?? shop.summary,
     path: `/beans/${shop.slug}`,
   });
 }
