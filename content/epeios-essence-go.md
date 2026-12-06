@@ -75,6 +75,7 @@ No.1 はタイムモア栗子 S3 です。順番は[ランキング](/articles/c
 
 ## あわせて読みたい
 
+- [タイムモア 栗子 S3 と Essence Go を比べる](/articles/timemore-chestnut-s3-vs-epeios-essence-go/)（両方を持つ運営者の選び方）
 - [タイムモア栗子 S3｜ふだん使っている手挽き](/articles/timemore-chestnut-s3/)（No.1のレビュー）
 - [コーヒーミル（手挽き・電動）の記事一覧](/categories/mill/)
 - [タイムモア S5 Pro と エペイオス Essence Go 比較](/articles/timemore-s5-pro-vs-essence-go/)

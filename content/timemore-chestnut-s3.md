@@ -49,6 +49,7 @@ Amazon ブラックフライデー（12/7まで）で選ぶ方へ：[買う前�
 
 ## あわせて読みたい
 
+- [タイムモア 栗子 S3 と Essence Go を比べる](/articles/timemore-chestnut-s3-vs-epeios-essence-go/)（両方を持つ運営者の選び方）
 - [コーヒーミルおすすめランキング](/articles/coffee-mill-ranking/)（S3が1位）
 - [Amazonブラックフライデー2026で買うコーヒー道具](/articles/amazon-black-friday-coffee-gear/)（買う前に確かめる3つ）
 - [エペイオス Essence Goレビュー](/articles/epeios-essence-go/)（もう一台の手挽き）
