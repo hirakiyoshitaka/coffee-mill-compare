@@ -17,7 +17,7 @@ date: "2026-10-27"
 
 家に置く1台がほしい人は、[タイムモア栗子 S3](/articles/timemore-chestnut-s3/)も見てください。
 
-Amazon ブラックフライデー（12/7まで）で選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
+年末年始に手挽きを選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
 
 価格の目安は、¥23,100（税込・公式掲載を基準としたサイト内固定値／改定は手動更新）です。2024年6月の[発表](https://prtimes.jp/main/html/rd/p/000000097.000059893.html)でも、市場想定価格は 23,100 円（税込）とされています。希望小売価格はオープン価格、という書き方です。下の写真は、EPEIOS 公式サイトの製品写真です。
 
