@@ -68,11 +68,11 @@ const guides: Guide[] = [
   },
   {
     slug: "amazon-black-friday-coffee-gear",
-    kicker: "セールの前に",
-    title: "ブラックフライデーの前に決めること",
-    text: "使っている2台を中心に、買う前に決めておくことをまとめました。本番は11月30日〜12月7日です。",
+    kicker: "年末年始に",
+    title: "年末年始に決めること",
+    text: "使っている2台を中心に、買う前に決めておくことをまとめました。",
     tag: "使っている2台が中心",
-    tile: ["Black Friday", "11月"],
+    tile: ["年末年始", "手挽き"],
   },
   {
     slug: "coffee-carrot-review",

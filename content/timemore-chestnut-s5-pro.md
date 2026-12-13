@@ -27,7 +27,7 @@ S3とS5 Proで迷ったら、まずこの比べから見てください。
 
 S5 Proは売り切れのことがあります。在庫はAmazonのページで確かめてください。売り切れなら、ふだん使っている栗子 S3 を見てください。
 
-Amazon ブラックフライデー（12/7まで）で選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
+年末年始に手挽きを選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
 
 このページは、栗子 S5 Pro の公式仕様と、公開されているレビューの要約です。体験談ではありません。
 
