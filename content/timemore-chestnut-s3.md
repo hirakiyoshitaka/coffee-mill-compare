@@ -19,7 +19,7 @@ date: "2026-11-04"
 
 いつもの豆が苦いとき、まず見直すのは挽き目です。豆の量をそろえるなら[コーヒースケールの選び方](/articles/coffee-scale-guide/)です。軽く回したいなら、[エペイオス Essence Go](/articles/epeios-essence-go/)も見てください。
 
-Amazon ブラックフライデー（12/7まで）で選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
+年末年始に手挽きを選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
 
 {{grinder:timemore-chestnut-s3}}
 
@@ -51,7 +51,7 @@ Amazon ブラックフライデー（12/7まで）で選ぶ方へ：[買う前�
 
 - [タイムモア 栗子 S3 と Essence Go を比べる](/articles/timemore-chestnut-s3-vs-epeios-essence-go/)（両方を持つ運営者の選び方）
 - [コーヒーミルおすすめランキング](/articles/coffee-mill-ranking/)（S3が1位）
-- [Amazonブラックフライデー2026で買うコーヒー道具](/articles/amazon-black-friday-coffee-gear/)（買う前に確かめる3つ）
+- [年末年始にコーヒーミルを選ぶなら](/articles/amazon-black-friday-coffee-gear/)（買う前に確かめる3つ）
 - [エペイオス Essence Goレビュー](/articles/epeios-essence-go/)（もう一台の手挽き）
 - [タイムモア S5 Pro と エペイオス Essence Go 比較](/articles/timemore-s5-pro-vs-essence-go/)
 - [珈琲きゃろっとの定期便を約1年続けた感想](/articles/coffee-carrot-review/)（ふだん挽いている豆）

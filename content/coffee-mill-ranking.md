@@ -19,7 +19,7 @@ date: "2026-10-26"
 </div>
 </aside>
 
-Amazon ブラックフライデー（12/7まで）で選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
+年末年始に手挽きを選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
 
 手挽きミルを買いたいけれど、どれを選べばいいか分からない人のための、デザインと高級感で並べた順番です。朝のコーヒーをゆっくり淹れたい人向けで、電動で一気に挽きたい人には向きません。
 
