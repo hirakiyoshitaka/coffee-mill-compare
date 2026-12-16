@@ -10,7 +10,7 @@ date: "2026-11-04"
 <ul>
 <li><strong>結論</strong>：運営者がふだん使っている手挽きは、この栗子 S3です。1回に約30gを挽いて2〜3杯分にしています</li>
 <li><strong>向く人</strong>：2〜3杯分をまとめて挽きたい方</li>
-<li><strong>向かない人</strong>：電動で一気に挽きたい方</li>
+<li><strong>向かない人</strong>：電動で一気に挽きたい方（<a href="/articles/hand-vs-electric-coffee-mill/">手挽きと電動の比べ</a>へ）</li>
 </ul>
 <div class="cta-after-table">
 <a href="https://www.amazon.co.jp/dp/B0CMZCK9PR?tag=stocknotelife-22" class="buy-link">タイムモア 栗子 S3 を Amazon で見る（広告）</a>
