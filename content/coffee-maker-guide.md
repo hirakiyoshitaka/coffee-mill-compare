@@ -79,7 +79,7 @@ date: "2026-10-30"
 - サイズは30.5×15×24.5cm、質量は約2.1kgです。消費電力は650W（本体）／100W（ミル部）です
 - オススメマンの10選で7位です
 
-[象印 EC-CD40 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0BP7JYK5W?tag=stocknotelife-22)
+[象印 EC-CD40 を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E8%B1%A1%E5%8D%B0+EC-CD40)
 
 <div class="cta-after-table">
 <a href="https://www.amazon.co.jp/dp/B081SWNSGW?tag=stocknotelife-22" class="buy-link">ツインバード CM-D465BをAmazonで見る（広告）</a>

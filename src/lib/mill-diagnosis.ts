@@ -177,7 +177,7 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     ],
     articleHref: "/articles/1zpresso-hand-grinder-lineup/",
     articleLabel: "1Zpresso の選び方（X-Ultra の節）",
-    buy: { kind: "search", href: "https://www.amazon.co.jp/dp/B0CHFNM1B4?tag=stocknotelife-22" },
+    buy: { kind: "search", href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+X-Ultra" },
   },
   zp6: {
     id: "zp6",
@@ -233,7 +233,7 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     name: "コマンダンテ C40 MK4",
     voice: "review-summary",
     summary:
-      "レビューまとめです。運営者はコマンダンテ C40 を使っていません。回した感じも、手に取った重さも書いていません。公式ページから整理した内容だけです。比較記事には栗子 S5 Pro も出ます。この診断が勧めるのは C40 です。S5 Pro は売り切れのため候補にしていません。",
+      "レビューまとめです。運営者はコマンダンテ C40 を使っていません。回した感じも、手に取った重さも書いていません。公式ページから整理した内容だけです。比較記事には栗子 S5 Pro も出ます。この診断が勧めるのは C40 です。S5 Pro は運営者が持っていない機種のため、この診断の候補にしていません。",
     specs: [
       "商品ページは、ドイツ製で、刃は高窒素合金の Nitro Blade だと説明しています",
       "公式は、摩耗に強く、手入れが少ない、とも書いています",

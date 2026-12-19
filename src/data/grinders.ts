@@ -76,7 +76,7 @@ export const grinderModels: Record<string, GrinderModel> = {
     adjustment: "外ダイヤル 1回転90クリック、1クリック15ミクロン",
     weightGrams: 910,
     priceJpyHint: "公式サイト表示 ¥25,800（2026年10月26日閲覧。プレセール価格の記載。税の扱いと在庫は購入ページで確認）",
-    highlight: "レビューまとめです。運営者は使っていません。売り切れのため、購入ボタンは出していません。",
+    highlight: "レビューまとめです。運営者は使っていません。持っていない機種のため、購入ボタンは出していません。",
     reviewSlug: "timemore-chestnut-s5-pro",
     rakutenUrl: "",
     amazonUrl: "",

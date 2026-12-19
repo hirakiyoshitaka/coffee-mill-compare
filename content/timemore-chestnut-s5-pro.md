@@ -5,7 +5,7 @@ category: "mill"
 date: "2026-10-27"
 ---
 
-これはタイムモア S5（栗子S5 Pro、timemore s5）のレビューまとめです。ふだん使っている手挽きは[タイムモア栗子 S3](/articles/timemore-chestnut-s3/)です。S5 Pro は売り切れなので、購入ボタンは出していません。
+これはタイムモア S5（栗子S5 Pro、timemore s5）のレビューまとめです。ふだん使っている手挽きは[タイムモア栗子 S3](/articles/timemore-chestnut-s3/)です。S5 Pro は運営者が持っていない機種のため、購入ボタンは出していません。
 
 ## S3と比べてどっちを買う？
 
@@ -23,17 +23,17 @@ S3とS5 Proで迷ったら、まずこの比べから見てください。
 
 公式の仕様は、刃48mm、重さは約910g、外ダイヤルは1回転90クリックです。家でドリップとエスプレッソの両方を1台で回したい人に向いています。持ち運びには向きません。
 
-S5 Pro は売り切れのため、購入ボタンは出していません。代わりに、ふだん使っている栗子 S3 を見てください。
+S5 Pro は運営者が持っていない機種のため、購入ボタンは出していません。代わりに、ふだん使っている栗子 S3 を見てください。
 
 年末年始に手挽きを選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
 
 このページは、栗子 S5 Pro の公式仕様と、公開されているレビューの要約です。体験談ではありません。
 
-価格は目安です。2026年10月26日に開いた[公式ページ](https://timemore.jp/products/timemore-manual-coffee-grinderchestnut-s5)では、¥25,800 と出ていました。プレセール価格、という記載と、在庫を補充中で発送は1月末見込み、という文もありました。いまは売り切れなので、このページに購入ボタンはありません。
+価格は目安です。2026年10月26日に開いた[公式ページ](https://timemore.jp/products/timemore-manual-coffee-grinderchestnut-s5)では、¥25,800 と出ていました。プレセール価格、という記載と、在庫を補充中で発送は1月末見込み、という文もありました。運営者が持っていない機種のため、このページに購入ボタンはありません。
 
 {{grinder:timemore-chestnut-s5-pro}}
 
-売り切れの S5 Pro の代わりに見るのは、[栗子 S3 のレビュー](/articles/timemore-chestnut-s3/)です。
+代わりに見るのは、[栗子 S3 のレビュー](/articles/timemore-chestnut-s3/)です。
 
 {{grinder:timemore-chestnut-s3}}
 

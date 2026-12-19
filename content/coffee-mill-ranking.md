@@ -49,7 +49,7 @@ date: "2026-10-26"
 
 {{grinder:timemore-chestnut-s3}}
 
-栗子 S5 Pro は売り切れのため、購入ボタンは出していません。仕様のまとめは[栗子 S5 Pro のレビューまとめ](/articles/timemore-chestnut-s5-pro/)です。
+栗子 S5 Pro は運営者が持っていない機種のため、購入ボタンは出していません。仕様のまとめは[栗子 S5 Pro のレビューまとめ](/articles/timemore-chestnut-s5-pro/)です。
 
 ## 2位 エペイオス Essence Go
 

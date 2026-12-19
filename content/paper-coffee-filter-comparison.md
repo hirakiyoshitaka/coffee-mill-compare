@@ -39,7 +39,7 @@ V60 の 02 サイズ用のペーパーフィルターです。1〜4杯用で、1
 
 カリタ ウェーブ 185専用のペーパーフィルターです。50枚入りです。
 
-[カリタ KWF-185 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B077GNTTSD?tag=stocknotelife-22)
+[カリタ KWF-185 を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%AA%E3%82%BF+KWF-185&tag=stocknotelife-22)
 
 ### CAFEC AC4-100W（アバカ・円すい・2〜4杯用）
 

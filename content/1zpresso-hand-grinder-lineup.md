@@ -82,7 +82,7 @@ J-Ultra は、公式が「1Zpressoでいちばん細かい」とする8ミクロ
 
 [1Zpresso Q2 を Amazon で見る（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+Q2)
 
-[1Zpresso X-Ultra を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0CHFNM1B4?tag=stocknotelife-22)
+[1Zpresso X-Ultra を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+X-Ultra)
 
 [1Zpresso ZP6 を Amazon で見る（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+ZP6)
 
