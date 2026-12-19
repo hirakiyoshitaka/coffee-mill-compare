@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArticleList } from "@/components/ArticleList";
+import { AuthorBox } from "@/components/AuthorBox";
 import { BeanDirectoryCard } from "@/components/BeanViews";
 import { BuyButtons, grinderBuyProps } from "@/components/BuyButtons";
 import { GrinderCard } from "@/components/GrinderCard";
@@ -11,22 +12,18 @@ import { categories, categoryHref, toolGuides } from "@/data/categories";
 import { getFeaturedModels } from "@/data/grinders";
 import { articleModified, getArticle } from "@/lib/articles";
 import { PrNotice } from "@/components/PrNotice";
-import { KitchenList } from "@/components/KitchenList";
-import { getKitchenArticles, kitchenPublic } from "@/lib/kitchen";
 
 const reviewSlugs = [
-  "coffee-mill-ranking",
-  "how-to-choose-hand-coffee-mill",
-  "luxury-relaxed-coffee-mill-best3",
-  "japanese-premium-coffee-makers",
-  "coffee-maker-guide",
-  "home-latte-espresso-machines",
-  "breville-vs-delonghi-all-in-one-espresso",
   "coffee-bean-subscription",
   "first-beans-after-hand-mill",
+  "coffee-mill-ranking",
+  "how-to-choose-hand-coffee-mill",
+  "coffee-maker-guide",
+  "japanese-premium-coffee-makers",
+  "timemore-chestnut-s3",
+  "coffee-carrot-review",
 ] as const;
 
-/** トップの「まず読む5本」。同じ形のカード（写真か文字の面 → 分類 → 見出し → 一文 → 更新日）で並べる。 */
 type Guide = {
   slug: string;
   kicker: string;
@@ -39,40 +36,44 @@ type Guide = {
 
 const guides: Guide[] = [
   {
+    slug: "coffee-bean-subscription",
+    kicker: "定期便",
+    title: "コーヒー豆の定期便おすすめ",
+    text: "先に見るのは LEO。約1年続けた記録があるのは珈琲きゃろっとです。解約とスキップも並べます。",
+    tag: "申し込み前に条件を比べる",
+    tile: ["LEO", "きゃろっと", "ブルーボトル"],
+  },
+  {
+    slug: "first-beans-after-hand-mill",
+    kicker: "お試し",
+    title: "コーヒー豆のお試し・最初の一袋",
+    text: "定期便の前に、まず一袋から試したい人向け。店ごとの入口を分けています。",
+    tag: "お試しから見る",
+    tile: ["お試し", "最初の一袋"],
+  },
+  {
     slug: "coffee-mill-ranking",
-    kicker: "ランキング",
-    title: "手挽きミルのおすすめ順",
-    text: "1位は栗子 S3、2位は Essence Go。3位のコマンダンテ C40 は使っておらず、レビューまとめです。",
-    tag: "使っている2台が上位",
+    kicker: "手挽きミル",
+    title: "手挽きコーヒーミル おすすめ",
+    text: "1位は栗子 S3、2位は Essence Go。3位のコマンダンテ C40 は公式仕様の比較です。",
+    tag: "家で使う2台が上位",
     tile: ["1　栗子 S3", "2　Essence Go", "3　C40"],
   },
   {
     slug: "timemore-chestnut-s3",
     kicker: "レビュー",
-    title: "タイムモア 栗子 S3",
+    title: "タイムモア S3 レビュー",
     text: "ふだん使っている手挽き。1回に約30gを挽いて、2〜3杯分にしています。仕様は公式ページから。",
     tag: "運営者がふだん使っています",
     image: { src: "/images/timemore-s3-green-cup.webp", alt: "運営者の S3 の横に置いた、淹れたコーヒーのカップ" },
   },
   {
-    slug: "epeios-essence-go",
-    kicker: "レビュー",
-    title: "エペイオス Essence Go",
-    text: "運営者の一言は「とにかく軽く回る」。38mm・10枚刃で、専用ケースが付きます。",
-    tag: "運営者が使っています",
-    image: {
-      src: "https://epeios.jp/cdn/shop/files/20250121_epeios_3177.jpg?v=1744272927&width=1200",
-      alt: "エペイオス Essence Go（EPEIOS公式サイトの製品写真）",
-      credit: "公式写真",
-    },
-  },
-  {
-    slug: "amazon-black-friday-coffee-gear",
-    kicker: "年末年始に",
-    title: "年末年始に決めること",
-    text: "使っている2台を中心に、買う前に決めておくことをまとめました。",
-    tag: "使っている2台が中心",
-    tile: ["年末年始", "手挽き"],
+    slug: "coffee-maker-guide",
+    kicker: "コーヒーメーカー",
+    title: "おうち用コーヒーメーカーの選び方",
+    text: "ミル付き全自動、ドリップ式、カプセル式の違い。機種の比較記事へ進めます。",
+    tag: "タイプから選ぶ",
+    tile: ["全自動", "ドリップ", "カプセル"],
   },
   {
     slug: "coffee-carrot-review",
@@ -87,36 +88,38 @@ const guides: Guide[] = [
   },
 ];
 
-const leadPaths = [
-  {
-    href: "/articles/coffee-mill-ranking/",
-    kicker: "コーヒーミル",
-    title: "手挽きのおすすめ",
-    text: "1位はタイムモア栗子 S3、2位はエペイオス Essence Go。3位のコマンダンテ C40 はレビューまとめで、使っていません。",
-    links: [
-      { href: "/articles/how-to-choose-hand-coffee-mill/", label: "選び方" },
-      { href: "/articles/luxury-relaxed-coffee-mill-best3/", label: "ベスト3" },
-    ],
-  },
-  {
-    href: "/articles/japanese-premium-coffee-makers/",
-    kicker: "コーヒーメーカー",
-    title: "比較記事から入る",
-    text: "日本ブランド3台、家でラテ、タイプの選び方、ブレビルとデロンギ。売り切れの機種は載せていません。運営者はこの機種を使っていません。公式の仕様と公開レビューのまとめです。",
-    links: [
-      { href: "/articles/coffee-maker-guide/", label: "選び方" },
-      { href: "/articles/home-latte-espresso-machines/", label: "家でラテ" },
-      { href: "/articles/breville-vs-delonghi-all-in-one-espresso/", label: "ブレビルとデロンギ" },
-    ],
-  },
+const pillars = [
   {
     href: "/articles/coffee-bean-subscription/",
-    kicker: "豆",
-    title: "お試しと定期便",
-    text: "定期便の比較と、最初の一袋。運営者が続けていた記録があるのは珈琲きゃろっとの定期便だけです。",
+    kicker: "01 豆",
+    title: "失敗しない定期便・お試しセット",
+    text: "コーヒー豆の定期便おすすめと、お試しから入る店を比べます。",
     links: [
-      { href: "/articles/first-beans-after-hand-mill/", label: "最初の一袋" },
+      { href: "/articles/coffee-bean-subscription/", label: "定期便を比べる" },
+      { href: "/articles/first-beans-after-hand-mill/", label: "お試し・最初の一袋" },
       { href: "/beans/coffee-carrot/", label: "きゃろっとのお試し" },
+    ],
+  },
+  {
+    href: "/articles/coffee-mill-ranking/",
+    kicker: "02 ミル",
+    title: "手挽き・電動コーヒーミル比較",
+    text: "家でふだん使う手挽きから、電動で一気に挽きたい人向けまで。",
+    links: [
+      { href: "/articles/coffee-mill-ranking/", label: "手挽きのおすすめ" },
+      { href: "/articles/timemore-chestnut-s3/", label: "タイムモア S3 レビュー" },
+      { href: "/articles/electric-coffee-grinder-guide/", label: "電動ミルの選び方" },
+    ],
+  },
+  {
+    href: "/articles/coffee-maker-guide/",
+    kicker: "03 メーカー",
+    title: "おうち用コーヒーメーカー選び",
+    text: "ボタン一つで淹れたい人向け。全自動、ドリップ、ラテ用マシンを分けます。",
+    links: [
+      { href: "/articles/coffee-maker-guide/", label: "選び方" },
+      { href: "/articles/japanese-premium-coffee-makers/", label: "日本ブランド3台" },
+      { href: "/articles/home-latte-espresso-machines/", label: "家でラテ" },
     ],
   },
 ] as const;
@@ -139,19 +142,38 @@ export default function HomePage() {
     return article ? [{ ...guide, modified: articleModified(article) }] : [];
   });
 
-  const kitchen = kitchenPublic ? getKitchenArticles().slice(0, 4) : [];
-
   return (
     <main className="page-wrap home-wrap">
       <section className="home-hero" aria-labelledby="home-title">
         <div className="home-hero-text">
-          <p className="hero-kicker">コーヒー道具の選び方ノート・PR を含みます</p>
-          <h1 id="home-title">家のコーヒー道具を、使っているものと公式情報で選ぶ。</h1>
+          <p className="hero-kicker">コーヒー専門メディア・PR を含みます</p>
+          <h1 id="home-title">コーヒー豆・ミル・メーカーを、買う前に比べる。</h1>
           <p className="home-lede">
-            手挽きミル、コーヒーメーカー、豆のどれを選べばいいか分からない人のためのノートです。朝のコーヒーを少し良い道具で淹れたい人向けで、電動で一気に挽きたい人には向きません。使っている道具は体験から、使っていない道具は公式の情報と公開レビューから書いています。
+            定期便とお試し、手挽きと電動のミル、おうち用コーヒーメーカー。迷ったら、下の3つから入ってください。使っている道具と豆は体験から、それ以外は公式の仕様と公開レビューから書いています。
           </p>
         </div>
+      </section>
 
+      <section className="home-pillars" aria-label="買う前に比べる3つ">
+        {pillars.map((pillar) => (
+          <article key={pillar.href} className="home-pillar">
+            <p className="home-pillar-kicker">{pillar.kicker}</p>
+            <h2>
+              <Link href={pillar.href}>{pillar.title}</Link>
+            </h2>
+            <p>{pillar.text}</p>
+            <p className="home-pillar-links">
+              {pillar.links.map((link) => (
+                <Link key={link.href} href={link.href} className="text-link">
+                  {link.label}
+                </Link>
+              ))}
+            </p>
+          </article>
+        ))}
+      </section>
+
+      <section className="home-hero home-hero-pick">
         <aside className="home-pick" aria-labelledby="home-pick-title">
           <p className="home-pick-label">迷ったら、この1台</p>
           <div className="home-pick-main">
@@ -182,30 +204,11 @@ export default function HomePage() {
         </aside>
       </section>
 
-      <nav className="path-links" aria-label="入口">
-        <Link href="/articles/coffee-mill-ranking/">
-          ミル
-          <small>おすすめランキング</small>
-        </Link>
-        <Link href="/articles/coffee-maker-guide/">
-          メーカー
-          <small>選び方と比較</small>
-        </Link>
-        <Link href="/articles/coffee-bean-subscription/">
-          豆
-          <small>お試しと定期便</small>
-        </Link>
-        <Link href="/categories">
-          道具
-          <small>カテゴリの目次</small>
-        </Link>
-      </nav>
-
       <PrNotice />
 
       <section className="section-block" id="start">
         <div className="section-heading">
-          <h2>まず読む5本</h2>
+          <h2>まず読む記事</h2>
           <Link href="/articles" className="text-link">
             読みものの一覧
           </Link>
@@ -254,7 +257,7 @@ export default function HomePage() {
           </Link>
         </div>
         <p className="section-lead">
-          No.1 は栗子 S3、No.2 はエペイオス Essence Go です。運営者がふだん使っているのは栗子 S3 で、1回に約30g、2〜3杯分です。栗子 S5 Pro は使っていません。
+          No.1 は栗子 S3、No.2 はエペイオス Essence Go です。運営者がふだん使っているのは栗子 S3 で、1回に約30g、2〜3杯分です。
         </p>
         <ul className="picks-grid">
           {models.map((model) => (
@@ -266,62 +269,7 @@ export default function HomePage() {
       </section>
 
       <section className="section-block" id="writer">
-        <div className="home-writer">
-          <div>
-            <p className="hero-kicker">書いている人</p>
-            <h2>58歳の会社員が、朝のコーヒーのために。</h2>
-            <p className="home-writer-lede">
-              出かける前に、急がず少し良い道具で淹れたい。体験として書くのは、下の3つだけです。
-            </p>
-          </div>
-          <dl className="home-writer-facts">
-            <div>
-              <dt>タイムモア 栗子 S3</dt>
-              <dd>ふだん使い。1回に約30g、2〜3杯分</dd>
-            </div>
-            <div>
-              <dt>エペイオス Essence Go</dt>
-              <dd>使っています。一言は「とにかく軽く回る」</dd>
-            </div>
-            <div>
-              <dt>珈琲きゃろっと</dt>
-              <dd>定期便を約1年続けていました</dd>
-            </div>
-          </dl>
-          <p className="home-writer-note">
-            ほかの道具は、公式の情報と公開レビューのまとめです。
-            <Link href="/about" className="text-link">
-              運営者情報
-            </Link>
-          </p>
-        </div>
-      </section>
-
-      <section className="section-block" id="paths">
-        <div className="section-heading">
-          <h2>目的から探す</h2>
-        </div>
-        <ul className="article-index">
-          {leadPaths.map((item, index) => (
-            <li key={item.href}>
-              <Link href={item.href} className="article-card">
-                <span className="article-number">{String(index + 1).padStart(2, "0")}</span>
-                <span>
-                  <span className="category">{item.kicker}</span>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </span>
-              </Link>
-              <p className="hero-actions">
-                {item.links.map((link) => (
-                  <Link key={link.href} href={link.href} className="text-link">
-                    {link.label}
-                  </Link>
-                ))}
-              </p>
-            </li>
-          ))}
-        </ul>
+        <AuthorBox />
       </section>
 
       <section className="section-block">
@@ -358,19 +306,6 @@ export default function HomePage() {
         </div>
         <ArticleList articles={articles} />
       </section>
-
-      {kitchenPublic ? (
-        <section className="section-block" id="kitchen">
-          <div className="section-heading">
-            <h2>キッチン・ストック</h2>
-            <Link href="/kitchen" className="text-link">
-              すべて
-            </Link>
-          </div>
-          <p className="section-lead">帰宅後のごはんやストック食品を、使う場面と一食量から選ぶノートです。体験談ではなく、メーカー資料と外部の使用記事をもとにしています。</p>
-          <KitchenList articles={kitchen} />
-        </section>
-      ) : null}
 
       <section className="section-block" id="categories">
         <div className="section-heading">

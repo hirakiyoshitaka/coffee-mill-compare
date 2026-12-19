@@ -1,14 +1,12 @@
 import Link from "next/link";
-import { kitchenPublic } from "@/lib/kitchen";
 
 const nav = [
-  { href: "/categories", label: "道具" },
-  { href: "/compare", label: "ミル比較" },
-  { href: "/mill-diagnosis", label: "ミル診断" },
+  { href: "/articles/coffee-bean-subscription", label: "定期便" },
+  { href: "/articles/coffee-mill-ranking", label: "ミル比較" },
+  { href: "/articles/coffee-maker-guide", label: "メーカー" },
   { href: "/beans", label: "豆" },
   { href: "/articles", label: "読みもの" },
-  { href: "/kitchen", label: "キッチン" },
-].filter((item) => kitchenPublic || item.href !== "/kitchen");
+];
 
 export function SiteHeader() {
   return (
@@ -22,7 +20,7 @@ export function SiteHeader() {
           </svg>
         </span>
         おうち時間の道具箱
-        <span className="brand-caption">おうち時間の道具を、条件から。</span>
+        <span className="brand-caption">豆・ミル・メーカーを、買う前に比べる。</span>
       </Link>
       <nav className="site-nav" aria-label="主なメニュー">
         {nav.map((item) => (

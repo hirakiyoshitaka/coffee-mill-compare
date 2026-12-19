@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AuthorBox } from "@/components/AuthorBox";
 import { BeanShopDetail } from "@/components/BeanViews";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { EvaluationPolicy } from "@/components/EvaluationPolicy";
 import { beanShops, getBeanShop } from "@/data/beans";
 import { pageMeta } from "@/lib/seo";
 
@@ -43,6 +45,8 @@ export default async function BeanShopPage({ params }: Props) {
         ]}
       />
       <BeanShopDetail shop={shop} />
+      <EvaluationPolicy />
+      <AuthorBox />
       <section className="section-block">
         <div className="section-heading">
           <h2>ほかの店</h2>

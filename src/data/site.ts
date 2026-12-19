@@ -9,9 +9,9 @@ export const siteConfig = {
   /** コーヒー道具のコーナー名（旧サイト名） */
   coffeeSectionName: "おうちカフェ道具帳",
   description:
-    "コーヒー道具を用途別に比べるノート。手挽きミルの仕様や焙煎店の紹介も置いています。価格は目安です。",
+    "コーヒー豆の定期便・お試し、手挽きと電動のミル、おうち用コーヒーメーカーを比べるノート。価格は目安です。",
   locale: "ja_JP" as const,
-  operatorName: "おうち時間の道具箱 編集部",
+  operatorName: "よんぴー",
   contactEmail: "ouchi.dougubako@gmail.com",
   contactEmailIsPlaceholder: false,
   legalUpdated: "2026-10-26",

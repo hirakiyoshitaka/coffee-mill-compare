@@ -22,7 +22,7 @@ const notoSerifJp = Noto_Serif_JP({
   display: "swap",
 });
 
-const homeTitle = "おうち時間の道具箱｜迷ったら1位のS3から選ぶ";
+const homeTitle = "おうち時間の道具箱｜コーヒー豆の定期便・ミル・メーカーを比べる";
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),

@@ -27,7 +27,7 @@ date: "2026-10-30"
 
 はじめてそろえるドリッパー、ケトル、スケールの順は[ハンドドリップ道具のそろえ方](/articles/hand-drip-gear-guide/)です。
 
-金属フィルターは、ドリッパーと一体の製品が多いです。紙を使わない一例として、KINTO SCS コーヒーカラフェセットが[水出し・アウトドアの記事](/articles/cold-brew-outdoor-coffee/)にあります。そちらの記事の時点の紹介で、ステンレスフィルター、電子レンジと食洗機への対応、と書かれています。運営者は使っていません。価格は変動します。
+金属フィルターは、ドリッパーと一体の製品が多いです。紙を使わない一例として、KINTO SCS コーヒーカラフェセットが[水出し・アウトドアの記事](/articles/cold-brew-outdoor-coffee/)にあります。そちらの記事の時点の紹介で、ステンレスフィルター、電子レンジと食洗機への対応、と書かれています。公式情報のまとめです。価格は変動します。
 
 [KINTO SCS カラフェセットをAmazonで見る（広告）](https://www.amazon.co.jp/dp/B00NFBMA7W?tag=stocknotelife-22)
 
@@ -49,7 +49,7 @@ date: "2026-10-30"
 
 [円すい型のペーパーフィルターを Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC+%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC+%E5%86%86%E3%81%99%E3%81%84)
 
-[カリタ ウェーブのフィルターを Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E3%82%AB%E3%83%AA%E3%82%BF+%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%96+%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)
+[カリタ ウェーブのフィルターを Amazon で見る（広告）](https://www.amazon.co.jp/dp/B077GNTTSD?tag=stocknotelife-22)
 
 [ステンレスのドリッパー用フィルターを Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%89%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC+%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9+%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)
 

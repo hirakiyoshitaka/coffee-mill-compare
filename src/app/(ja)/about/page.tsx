@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AuthorBox } from "@/components/AuthorBox";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { formatJaDate, getSiteUrl, siteConfig } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
@@ -18,6 +19,9 @@ export default function AboutPage() {
       <Breadcrumb items={[{ href: "/", label: "ホーム" }, { label: "運営者情報" }]} />
       <h1 className="page-title">運営者情報</h1>
       <p className="mt-3 text-sm text-stone-500">最終更新：{formatJaDate(siteConfig.legalUpdated)}</p>
+      <div className="mt-8">
+        <AuthorBox />
+      </div>
       <dl className="mt-8 space-y-6 text-sm leading-relaxed text-stone-700">
         <div>
           <dt className="font-medium text-stone-900">サイト名</dt>
@@ -32,7 +36,7 @@ export default function AboutPage() {
         <div>
           <dt className="font-medium text-stone-900">運営</dt>
           <dd className="mt-1">
-            {siteConfig.operatorName}（個人運営）。個人の氏名、住所、電話番号は公開していません。
+            {siteConfig.operatorName}（個人運営）。体験として書くのは、タイムモア 栗子 S3、エペイオス Essence Go、珈琲きゃろっとの定期便（約1年）です。個人の氏名、住所、電話番号は公開していません。
           </dd>
         </div>
         <div>

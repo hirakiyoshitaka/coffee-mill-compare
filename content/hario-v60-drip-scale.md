@@ -1,6 +1,6 @@
 ---
 title: "HARIO V60 ドリップスケール VSTN-2000B｜量る・計るが1台で"
-description: "HARIO V60 ドリップスケール VSTN-2000B は、重さと時間を1台で計れるタイマー付きスケールです。公式の仕様と、ほかの2点との比べ方をまとめます。レビューまとめです。運営者は使っていません。"
+description: "HARIO V60 ドリップスケール VSTN-2000B は、重さと時間を1台で計れるタイマー付きスケールです。公式の仕様と、ほかの2点との比べ方をまとめます。レビューまとめです。"
 category: "scale"
 date: "2026-11-22"
 ---
@@ -9,7 +9,7 @@ date: "2026-11-22"
 
 年末年始に手挽きを選ぶ方へ：[買う前に確かめる3つ](/articles/amazon-black-friday-coffee-gear/)
 
-この記事はレビューまとめです。運営者は使っていません。
+この記事はレビューまとめです。
 
 ## 結論：迷ったら VSTN-2000B
 
@@ -32,7 +32,7 @@ date: "2026-11-22"
 | 本体 | ABS樹脂 |
 | JAN | 4977642021907 |
 
-[HARIO VSTN-2000B を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=HARIO+VSTN-2000B&tag=stocknotelife-22)
+[HARIO VSTN-2000B を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B08VRSZVN4?tag=stocknotelife-22)
 
 ## 他の2点と比べた理由
 
@@ -40,7 +40,7 @@ date: "2026-11-22"
 
 タイマー付きのスケールで、注ぎ始めると自動でタイマーが動きます。電源は充電式です。VSTN-2000B はタイマーを手動で動かし、電源は乾電池式です。充電の手間をかけたくない人には VSTN-2000B、注ぎ始めと同時に自動で計りたい人には Black Mirror Basic 2.0、という分かれ方です。
 
-[TIMEMORE Black Mirror Basic 2.0 を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=TIMEMORE+Black+Mirror+Basic+2.0&tag=stocknotelife-22)
+[TIMEMORE Black Mirror Basic 2.0 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B07YCSF8VP?tag=stocknotelife-22)
 
 ### タイマーなしのはかり
 

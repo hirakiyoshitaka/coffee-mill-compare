@@ -3,7 +3,11 @@ import { categories, categoryHref } from "@/data/categories";
 import { siteConfig } from "@/data/site";
 
 const guides = [
-  { href: "/compare", label: "ミル比較" },
+  { href: "/articles/coffee-bean-subscription", label: "コーヒー豆の定期便" },
+  { href: "/articles/first-beans-after-hand-mill", label: "コーヒー豆のお試し" },
+  { href: "/articles/coffee-mill-ranking", label: "手挽きコーヒーミル" },
+  { href: "/articles/coffee-maker-guide", label: "コーヒーメーカー" },
+  { href: "/compare", label: "ミル比較表" },
   { href: "/beans", label: "豆の店" },
   { href: "/articles", label: "読みもの" },
   { href: "/about", label: "運営者情報" },
@@ -19,7 +23,7 @@ export function SiteFooter() {
       <p className="footer-brand">
         {siteConfig.name}
         <small className="mt-2 block font-sans text-[15px] font-normal tracking-normal text-[var(--muted)]">
-          道具と豆を、買う前の条件から。
+          豆と道具を、買う前の条件から。
         </small>
       </p>
       <div className="footer-links">

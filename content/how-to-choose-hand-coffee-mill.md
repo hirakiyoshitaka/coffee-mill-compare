@@ -1,6 +1,6 @@
 ---
-title: "はじめての手挽きコーヒーミルの選び方｜刃の径・挽き目調整・重さ・置き場所の4つで決める"
-description: "はじめて手挽きコーヒーミルを買う人向けに、見るポイントを4つにしぼって説明します。数値はメーカー公表値をもとにしたサイト内の掲載データで、当サイトが計測したものではありません。価格は目安です。"
+title: "手挽きコーヒーミル おすすめの選び方｜刃の径・挽き目調整・重さ・置き場所"
+description: "手挽きコーヒーミル おすすめを、はじめて買う人向けに4つの軸で説明します。数値はメーカー公表値で、当サイトが計測したものではありません。価格は目安です。"
 category: "mill"
 date: "2026-10-27"
 ---
@@ -60,7 +60,7 @@ date: "2026-10-27"
 
 ## ランキングと比較表
 
-2台を並べて見たい人は、[ランキング](/articles/coffee-mill-ranking/)と[スペック比較](/compare/)を開いてください。1Zpressoを役割で分ける比較は[1Zpressoの手挽きミルの選び方](/articles/1zpresso-hand-grinder-lineup/)、コマンダンテ C40 と栗子 S5 Pro の仕様の違いは[C40とタイムモアの比較](/articles/comandante-c40-vs-timemore/)です。C40 も 1Zpresso も、運営者は使っていません。
+2台を並べて見たい人は、[ランキング](/articles/coffee-mill-ranking/)と[スペック比較](/compare/)を開いてください。1Zpressoを役割で分ける比較は[1Zpressoの手挽きミルの選び方](/articles/1zpresso-hand-grinder-lineup/)、コマンダンテ C40 と栗子 S5 Pro の仕様の違いは[C40とタイムモアの比較](/articles/comandante-c40-vs-timemore/)です。C40 も 1Zpresso も、公式情報のまとめです。
 
 [コマンダンテ C40 MK4 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B07JQ4P976?tag=stocknotelife-22)
 

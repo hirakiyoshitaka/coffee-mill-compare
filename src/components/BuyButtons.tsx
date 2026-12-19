@@ -21,6 +21,14 @@ type Props = {
   primaryHref?: string;
 };
 
+function shopClass(href: string): string {
+  if (/amazon\.co\.jp|amazon\.com/i.test(href)) return "buy-link buy-link-amazon";
+  if (/rakuten\.co\.jp/i.test(href)) return "buy-link buy-link-rakuten";
+  if (/px\.a8\.net/i.test(href)) return "buy-link buy-link-official";
+  if (/shopping\.yahoo\.co\.jp/i.test(href)) return "buy-link buy-link-yahoo";
+  return "buy-link";
+}
+
 export function grinderBuyProps(model: Pick<GrinderModel, "id" | "type" | "name" | "rakutenUrl" | "amazonUrl" | "yahooUrl" | "shopeeMyUrl" | "moshimoHtml" | "purchaseNote" | "ownerUse">, locale: SiteLocale = "ja", noteLocalized = false): Props {
   const d = cardDict[locale];
   const amazonCom = cardUsAmazonUrl(model, locale);
@@ -36,7 +44,8 @@ export function grinderBuyProps(model: Pick<GrinderModel, "id" | "type" | "name"
       { href: localesWithoutOverseasAmazon.has(locale) ? undefined : model.amazonUrl, label: locale === "ja" && model.ownerUse ? d.amazonStock ?? d.amazon : d.amazon },
       { href: amazonCom, label: d.amazonCom ?? "Check price on Amazon.com" },
       { href: model.yahooUrl, label: d.yahoo },
-      { href: model.shopeeMyUrl, label: d.shopeeMy },
+      // 日本語ページでは、マレーシア向け Shopee を出さない
+      { href: locale === "ja" ? undefined : model.shopeeMyUrl, label: d.shopeeMy },
       { href: locale === "zh-tw" ? shopeeTwAffiliateUrl(model.id) : undefined, label: d.shopeeTw ?? "在 Shopee（台灣）查看" },
     ],
   };
@@ -59,7 +68,7 @@ export function BuyButtons({ name, links, html, note, locale = "ja", primaryHref
       <p className="buy-note">{d.buyNote}</p>
       {note ? <p className="fine buy-choice">{note}</p> : null}
       {ordered.map((link) => (
-        <a key={link.label} className={`buy-link${primary && link !== primary ? " buy-link-secondary" : ""}`} href={link.href} target="_blank" rel={affiliateRel}>
+        <a key={link.label} className={`${shopClass(link.href)}${primary && link !== primary ? " buy-link-secondary" : ""}`} href={link.href} target="_blank" rel={affiliateRel}>
           {primary ? <span>{link.label}</span> : link.label}
           <small>{primary ? `（${d.ad}）` : d.ad}</small>
           <span className="sr-only">{locale === "en" ? `(${name} · ${d.external})` : `（${name}・${d.external}）`}</span>

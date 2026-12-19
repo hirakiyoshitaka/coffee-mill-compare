@@ -1,19 +1,33 @@
 ---
-title: "コーヒー豆の定期便おすすめ比較｜LEO・珈琲きゃろっと・ブルーボトル。解約とスキップ"
-description: "コーヒーの定期便を比べるページです。先に見るのは LEO SPECIALTY COFFEE です。約1年続けた記録があるのは珈琲きゃろっとです。LEO とブルーボトルコーヒーの料金は、2026年11月22日に開いた公式ページの表示です。"
+title: "コーヒー豆 定期便 おすすめ｜LEO・珈琲きゃろっと・ブルーボトルを比較"
+description: "コーヒー豆 定期便 おすすめの比較です。先に見るのは LEO SPECIALTY COFFEE。約1年続けた記録があるのは珈琲きゃろっとです。解約とスキップの条件も並べます。"
 category: "beans"
 date: "2026-11-04"
 ---
 
-このページは、コーヒーの定期便を比べる場所です。先に見るのは、LEO SPECIALTY COFFEE です。約1年続けた記録は[珈琲きゃろっとの定期便を約1年続けた感想](/articles/coffee-carrot-review/)に分けています。
+<aside class="article-picks" aria-label="おすすめ結論">
+<h2>まず結論</h2>
+<ul>
+<li><strong>先に見る定期便</strong>：LEO SPECIALTY COFFEE。月額3,980円（税込）から、送料無料、毎月2種類。公式条件の比較です</li>
+<li><strong>約1年の記録がある店</strong>：珈琲きゃろっと。体験の記録があるのは、この店だけです</li>
+<li><strong>カフェの豆を家で</strong>：ブルーボトルコーヒー。公式条件の比較です</li>
+</ul>
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36WQ2Q+5XNE+5YJRM" class="buy-link">LEO SPECIALTY COFFEEの定期便を見る（広告）</a>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEQHR+383LAA+2CG0+5YJRM" class="buy-link">珈琲きゃろっとのお試しセットを見る（広告）</a>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36BAGY+5UFU+5YJRM" class="buy-link">ブルーボトルコーヒーの定期便を見る（広告）</a>
+</div>
+</aside>
 
-運営者が自分で続けた記録があるのは、珈琲きゃろっとの定期便だけです。LEO SPECIALTY COFFEE、ブルーボトルコーヒー、PostCoffee は使っていません。レビューまとめです。店のお客さんの声と、テイスティング評は写していません。味の点数は付けていません。
+このページは、コーヒー豆の定期便おすすめを比べる場所です。先に見るのは、LEO SPECIALTY COFFEE です。約1年続けた記録は[珈琲きゃろっとの定期便を約1年続けた感想](/articles/coffee-carrot-review/)に分けています。
 
 ## コーヒー豆の定期便 おすすめ結論
 
-先に開くのは、LEO SPECIALTY COFFEE です。理由は、公式の条件だけです。月額3,980円（税込）からで、送料は無料です。毎月2種類の豆が届きます。スキップや一時停止、解約はマイページでできます。運営者は使っていません。公式ページの情報のまとめです。
+先に開くのは、LEO SPECIALTY COFFEE です。理由は、公式の条件だけです。月額3,980円（税込）からで、送料は無料です。毎月2種類の豆が届きます。スキップや一時停止、解約はマイページでできます。
 
-[LEO SPECIALTY COFFEEの定期便を見る（広告）](https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36WQ2Q+5XNE+5YJRM)
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36WQ2Q+5XNE+5YJRM" class="buy-link">LEO SPECIALTY COFFEEの定期便を見る（広告）</a>
+</div>
 
 ## 届く形と、やめ方
 
@@ -29,7 +43,7 @@ date: "2026-11-04"
 
 ## LEO SPECIALTY COFFEE：先に見る定期便
 
-[LEO SPECIALTY COFFEE](/beans/leo-specialty-coffee/)の豆・粉の定期便です。使っていません。公式ページの情報のまとめです。レビューまとめです。
+[LEO SPECIALTY COFFEE](/beans/leo-specialty-coffee/)の豆・粉の定期便です。公式ページの条件をまとめています。
 
 2026年11月22日に開いた[豆・粉の定期便](https://leo-specialty-coffee.com/products/leo%E7%89%B9%E5%88%A5%E5%AE%9A%E6%9C%9F%E4%BC%9A%E5%93%A1%E9%80%81%E6%96%99%E7%84%A1%E6%96%99-%E6%95%B0%E9%87%8F%E9%99%90%E5%AE%9A)には、次がありました。
 
@@ -46,7 +60,9 @@ date: "2026-11-04"
 
 組み合わせによって売り切れになるかは、その画面で確認してください。売り切れの組み合わせは、ここでは勧めません。
 
-[LEO SPECIALTY COFFEEの定期便を見る（広告）](https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36WQ2Q+5XNE+5YJRM)
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36WQ2Q+5XNE+5YJRM" class="buy-link">LEO SPECIALTY COFFEEの定期便を見る（広告）</a>
+</div>
 
 ## 珈琲きゃろっと：約1年続けた定期便
 
@@ -54,7 +70,7 @@ date: "2026-11-04"
 
 2026年11月4日に開いた[申し込みページ](https://coffeecarrot.jp/user_data/kurubesa.php)には、次がありました。
 
-上は豆と粉の定期便です。ドリップバッグ30包の定期便は別の商品です。[ドリップバッグの定期便の比較](/articles/drip-bag-subscription/)に、2026年11月5日の公式ページの料金と休止の条件をまとめました。運営者は使っていません。
+上は豆と粉の定期便です。ドリップバッグ30包の定期便は別の商品です。[ドリップバッグの定期便の比較](/articles/drip-bag-subscription/)に、2026年11月5日の公式ページの料金と休止の条件をまとめました。公式情報のまとめです。
 
 - 通常の申し込みは最低3回。4回目以降に解約できる。年間契約は最低12回で、13回目以降。
 - 解約の連絡がなければ、期間のあと自動で更新する。解約は、配達の3日前までに、電話またはメール。
@@ -91,11 +107,13 @@ date: "2026-11-04"
 
 PDFの「1袋220g」と、袋に印刷された「200g（定期便220g）」は、両方を残します。どちらのグラムが中身の実測かは、量っていません。
 
-[珈琲きゃろっとのお試しセットを見る（広告）](https://px.a8.net/svt/ejp?a8mat=4BEQHR+383LAA+2CG0+5YJRM)
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEQHR+383LAA+2CG0+5YJRM" class="buy-link">珈琲きゃろっとのお試しセットを見る（広告）</a>
+</div>
 
 ## ブルーボトルコーヒー：カフェの豆を家で
 
-使っていません。公式ページの情報のまとめです。レビューまとめです。
+公式ページの条件をまとめています。
 
 2026年11月22日に開いた[定期便のページ](https://store.bluebottlecoffee.jp/pages/subscription)と、[バリスタのおすすめブレンドの商品ページ](https://store.bluebottlecoffee.jp/products/su001)には、次がありました。
 
@@ -107,11 +125,13 @@ PDFの「1袋220g」と、袋に印刷された「200g（定期便220g）」は�
 - 支払いはクレジットカードです。定期便のページには、VISA、Mastercard、American Express とあります。2回目以降の支払い日は、お届け予定日の7日前です。
 - 初回は、注文後3営業日以内に発送の手配があります。
 
-[ブルーボトルコーヒー公式オンラインストアで定期便を見る（広告）](https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36BAGY+5UFU+5YJRM)
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36BAGY+5UFU+5YJRM" class="buy-link">ブルーボトルコーヒー公式オンラインストアで定期便を見る（広告）</a>
+</div>
 
 ## PostCoffee（レビューまとめ）
 
-使っていません。このサイトに、PostCoffee のアフィリエイト URL はありません。購入ボタンは出していません。
+このサイトに、PostCoffee のアフィリエイト URL はありません。購入ボタンは出していません。
 
 2026年11月4日の[定期便ページ](https://postcoffee.co/subscription/)は、月額2,180円（税込）から、送料無料、と書いています。2026年5月1日に価格を改定した、ともあります。売り切れの表示は、その取得にはありませんでした。
 
@@ -136,7 +156,7 @@ PDFの「1袋220g」と、袋に印刷された「200g（定期便220g）」は�
 
 | 項目 | LEO | くるべさ | ブルーボトル | PostCoffee |
 | --- | --- | --- | --- | --- |
-| 使用 | 未使用。レビューまとめ | 運営者が約1年続けた。袋の味は書いていない | 未使用。レビューまとめ | 未使用。レビューまとめ |
+| 使用 | 公式条件の比較 | 運営者が約1年続けた。袋の味は書いていない | 公式条件の比較 | 公式条件の比較 |
 | 公式ページを開いた日 | 2026年11月22日 | 2026年11月4日 | 2026年11月22日 | 2026年11月4日 |
 | 最初に見るもの | LEO。月額3,980円から。送料無料 | くるべさ。最低3回。感想は別記事 | ブレンド入り4,158円/月。200g×2袋 | そのまま定期便。購入ボタンは出していない |
 | 届く形 | 豆のまま・粉。300gと400g。ドリップバッグ30包は別 | 豆のまま（オススメ）と中細挽。定番にドリップバッグ10g×10P。別料金は、開いた一覧に無かった | 豆のままだけ。200g×2袋。粉は選べない | 豆、中挽きの粉、ドリップバッグ。ドリップの追加料金は、開いた料金表に無かった |
@@ -154,11 +174,15 @@ PDFの「1袋220g」と、袋に印刷された「200g（定期便220g）」は�
 
 - **珈琲きゃろっと**：運営者が約1年続けた定期便です。お試しセットは、定期便「くるべさ」を3回続けるか迷う人のためのものです。定期便は通常の申し込みで最低3回です。運営者はお試しセットを飲んでいません。中身と値段は、ボタンの先の公式ページで確認してください。
 
-[珈琲きゃろっとのお試しセットを見る（広告）](https://px.a8.net/svt/ejp?a8mat=4BEQHR+383LAA+2CG0+5YJRM)
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEQHR+383LAA+2CG0+5YJRM" class="buy-link">珈琲きゃろっとのお試しセットを見る（広告）</a>
+</div>
 
-- **LEO SPECIALTY COFFEE**：豆・粉の定期便です。300g（150g×2種）と400g（200g×2種）があり、毎月2種類が届きます。スキップ、一時停止、解約はマイページでできます。最低回数は、2026年11月22日に開いた公式ページの範囲では一つに読めませんでした。運営者は使っていません。公式ページの情報のまとめです。
+- **LEO SPECIALTY COFFEE**：豆・粉の定期便です。300g（150g×2種）と400g（200g×2種）があり、毎月2種類が届きます。スキップ、一時停止、解約はマイページでできます。最低回数は、2026年11月22日に開いた公式ページの範囲では一つに読めませんでした。
 
-[LEO SPECIALTY COFFEEの定期便を見る（広告）](https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36WQ2Q+5XNE+5YJRM)
+<div class="cta-after-table">
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+36WQ2Q+5XNE+5YJRM" class="buy-link">LEO SPECIALTY COFFEEの定期便を見る（広告）</a>
+</div>
 
 ## 定期便の前に、別の店を小さく試すなら
 
@@ -168,10 +192,10 @@ PDFの「1袋220g」と、袋に印刷された「200g（定期便220g）」は�
 
 ## どれを選ぶ？
 
-- **先に見る店**：LEO SPECIALTY COFFEE。月額3,980円（税込）から、送料無料、毎月2種類。未使用です。公式ページの情報のまとめです。
+- **先に見る店**：LEO SPECIALTY COFFEE。月額3,980円（税込）から、送料無料、毎月2種類。公式ページの条件です。
 - **約1年の記録がある店**：珈琲きゃろっと。体験の記録があるのは、この店だけです。
-- **カフェの豆を家で、という人**：ブルーボトルコーヒー。未使用です。ブレンド入りは4,158円/月で、200g×2袋です。
-- **FAQ に最低回数がない店**：PostCoffee。未使用です。購入ボタンはありません。
+- **カフェの豆を家で、という人**：ブルーボトルコーヒー。ブレンド入りは4,158円/月で、200g×2袋です。
+- **FAQ に最低回数がない店**：PostCoffee。購入ボタンはありません。
 
 豆は挽きたてが香ります。道具は[ハンドドリップ道具のそろえ方](/articles/hand-drip-gear-guide/)です。
 

@@ -177,7 +177,7 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     ],
     articleHref: "/articles/1zpresso-hand-grinder-lineup/",
     articleLabel: "1Zpresso の選び方（X-Ultra の節）",
-    buy: { kind: "search", href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+X-Ultra" },
+    buy: { kind: "search", href: "https://www.amazon.co.jp/dp/B0CHFNM1B4?tag=stocknotelife-22" },
   },
   zp6: {
     id: "zp6",
@@ -210,7 +210,7 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     ],
     articleHref: "/articles/1zpresso-hand-grinder-lineup/",
     articleLabel: "1Zpresso の選び方（K-Ultra の節）",
-    buy: { kind: "search", href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+K-Ultra" },
+    buy: { kind: "search", href: "https://www.amazon.co.jp/dp/B0CF8KW43N?tag=stocknotelife-22" },
   },
   "j-ultra": {
     id: "j-ultra",
@@ -226,7 +226,7 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     ],
     articleHref: "/articles/1zpresso-hand-grinder-lineup/",
     articleLabel: "1Zpresso の選び方（J-Ultra の節）",
-    buy: { kind: "search", href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+J-Ultra" },
+    buy: { kind: "search", href: "https://www.amazon.co.jp/dp/B0CMQNFZ1T?tag=stocknotelife-22" },
   },
   c40: {
     id: "c40",
@@ -245,13 +245,17 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     articleLabel: "コマンダンテ C40 と栗子 S5 Pro の比較",
     buy: {
       kind: "search",
-      href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%80%E3%83%B3%E3%83%86+C40",
+      href: "https://www.amazon.co.jp/dp/B07JQ4P976?tag=stocknotelife-22",
     },
   },
 };
 
 export function buyLinkNote(product: DiagnosisProduct): string {
-  if (product.buy.kind === "search") return searchNote;
+  if (product.buy.kind === "search") {
+    return product.buy.href.includes("/s?")
+      ? searchNote
+      : "在庫と価格は、開いた販売ページで確認してください。ボタンは、データに入っている購入リンクだけです。";
+  }
   return "在庫と価格は、開いた販売ページで確認してください。ボタンは、データに入っている購入リンクだけです。";
 }
 

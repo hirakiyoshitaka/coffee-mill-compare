@@ -5,7 +5,9 @@ import { ArticleBody } from "@/components/ArticleBody";
 import { ArticleOpening } from "@/components/ArticleOpening";
 import styles from "@/components/ArticleOpening.module.css";
 import { ArticlePicks, QuickPick } from "@/components/ArticlePicks";
+import { AuthorBox } from "@/components/AuthorBox";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { EvaluationPolicy } from "@/components/EvaluationPolicy";
 import { PrNotice } from "@/components/PrNotice";
 import { categoryHref, getCategory } from "@/data/categories";
 import { formatJaDate, siteConfig } from "@/data/site";
@@ -97,7 +99,7 @@ export default async function ArticlePage({ params }: Props) {
     mainEntityOfPage: pageUrl,
     image: `${siteUrl}/images/og-default.jpg`,
     inLanguage: "ja",
-    author: { "@type": "Organization", name: siteConfig.operatorName },
+    author: { "@type": "Person", name: siteConfig.operatorName },
     publisher: { "@type": "Organization", name: siteConfig.name },
   };
 
@@ -146,6 +148,7 @@ export default async function ArticlePage({ params }: Props) {
         )}
       </ArticleOpening>
       <div className={styles.notice}><PrNotice /></div>
+      <EvaluationPolicy />
       <p className="my-6 text-base leading-relaxed text-stone-600">{article.description}</p>
       {ownConclusionParts ? (
         <div>
@@ -180,6 +183,7 @@ export default async function ArticlePage({ params }: Props) {
           </ul>
         </aside>
       ) : null}
+      <AuthorBox />
       <ShareButtons url={pageUrl} title={article.title} label="この記事をシェア" />
     </main>
   );

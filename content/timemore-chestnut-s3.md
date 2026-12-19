@@ -1,6 +1,6 @@
 ---
-title: "タイムモア 栗子 S3 レビュー｜1回30gをふだん挽く手挽き"
-description: "タイムモア 栗子 S3 のレビュー。運営者はこの手挽きをふだん使い、1回に約30gを挽いて2〜3杯分にしています。外側のダイヤルで挽き目を決めます。刃・外ダイヤルの挽き目調整・ベアリングは公式ページの仕様をまとめました。"
+title: "タイムモア S3 レビュー｜栗子 S3 を1回30gふだん挽く手挽き"
+description: "タイムモア S3 レビュー。運営者はこの手挽きをふだん使い、1回に約30gを挽いて2〜3杯分にしています。外側のダイヤルで挽き目を決めます。刃・外ダイヤルの挽き目調整・ベアリングは公式ページの仕様をまとめました。"
 category: "mill"
 date: "2026-11-04"
 ---
@@ -14,6 +14,7 @@ date: "2026-11-04"
 </ul>
 <div class="cta-after-table">
 <a href="https://www.amazon.co.jp/dp/B0CMZCK9PR?tag=stocknotelife-22" class="buy-link">タイムモア 栗子 S3 を Amazon で見る（広告）</a>
+<a href="https://hb.afl.rakuten.co.jp/ichiba/58d84d03.7b0724e9.58d84d04.7cac0326/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftimemore%2Fs3%2F&amp;link_type=picttext&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" class="buy-link">タイムモア 栗子 S3 を楽天市場で見る（広告）</a>
 </div>
 </aside>
 
@@ -43,7 +44,7 @@ date: "2026-11-04"
 
 ## 購入
 
-2026年11月4日時点で、Amazon.co.jp の商品ページ（S3 Black、ASIN B0CMZCK9PR）は在庫ありでした。このボタンの行き先は、そのページです。同じページには S3 Green と ESP Black も並びます。買うときは、商品名が栗子 S3 であることを確認してください。
+2026年11月4日時点で、Amazon.co.jp の栗子 S3 の商品ページは在庫ありでした。このボタンの行き先は、そのページです。同じページには S3 Green と ESP Black も並びます。買うときは、商品名が栗子 S3 であることを確認してください。
 
 [タイムモア 栗子 S3 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0CMZCK9PR?tag=stocknotelife-22)
 

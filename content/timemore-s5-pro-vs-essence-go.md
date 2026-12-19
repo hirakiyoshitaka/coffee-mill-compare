@@ -1,13 +1,13 @@
 ---
 title: "タイムモア S5 Pro と エペイオス Essence Go 比較｜どっちを買う？手挽きミル2台の違い"
-description: "タイムモア栗子 S5 Pro とエペイオス Essence Go を、メーカー公表の仕様で比べます。S5 Pro はレビューまとめで、運営者は使っていません。ふだん使っているのは栗子 S3 です。Essence Go の実感は「とにかく軽く回る」だけです。"
+description: "タイムモア栗子 S5 Pro とエペイオス Essence Go を、メーカー公表の仕様で比べます。S5 Pro はレビューまとめで、公式情報のまとめです。ふだん使っているのは栗子 S3 です。Essence Go の実感は「とにかく軽く回る」だけです。"
 category: "mill"
 date: "2026-10-29"
 ---
 
 手挽きコーヒーミルで迷いやすい2台、[タイムモア栗子 S5 Pro](/articles/timemore-chestnut-s5-pro/)と[エペイオス Essence Go](/articles/epeios-essence-go/)を比べます。
 
-S5 Pro の節はレビューまとめです。運営者は使っていません。当サイトで粒度や抽出時間を測った数字はありません。
+S5 Pro の節はレビューまとめです。公式情報のまとめです。当サイトで粒度や抽出時間を測った数字はありません。
 
 ## 結論
 

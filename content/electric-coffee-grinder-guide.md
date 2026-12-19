@@ -45,9 +45,9 @@ date: "2026-10-29"
 
 具体的な機種は Amazon で比較できます。価格と仕様は購入前に必ず商品ページで確認してください。
 
-[電動コーヒーミル（臼式）を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E9%9B%BB%E5%8B%95%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9F%E3%83%AB+%E8%87%BC%E5%BC%8F)
+[電動コーヒーミル（臼式）を Amazon で見る（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E9%9B%BB%E5%8B%95%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9F%E3%83%AB+%E8%87%BC%E5%BC%8F)
 
-[電動コーヒーミル（コーン式）を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E9%9B%BB%E5%8B%95%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9F%E3%83%AB+%E3%82%B3%E3%83%BC%E3%83%B3%E5%BC%8F)
+[電動コーヒーミル（コーン式）を Amazon で見る（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E9%9B%BB%E5%8B%95%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9F%E3%83%AB+%E3%82%B3%E3%83%BC%E3%83%B3%E5%BC%8F)
 
 ## 上位記事が挙げる具体機種3台
 
@@ -60,7 +60,7 @@ date: "2026-10-29"
 - ドージングカップが付きます（54mm／58mmのアダプター付き）
 - マイベストの電動コーヒーミル検証で1位です
 
-[Baratza Encore ESP を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=Baratza+Encore+ESP)
+[Baratza Encore ESP を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0CY2CPFL1?tag=stocknotelife-22)
 
 ### Delimo DL-CG430（コードレス・コーン式）
 
@@ -71,7 +71,7 @@ date: "2026-10-29"
 - セラミック臼のコードレス機やプロペラ刃の機種とは別モデルです
 - マイベストの検証で8位、CoffeeMachineLabの7選に入っています
 
-[Delimo DL-CG430 を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=Delimo+DL-CG430)
+[Delimo DL-CG430 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0F8Q8W984?tag=stocknotelife-22)
 
 ### BelleLife BLF-CG011（コーン式）
 
@@ -80,7 +80,7 @@ date: "2026-10-29"
 - 5〜60秒のタイマーと、静電気の防止があります
 - マイベストの検証で5位、コスパ1位です
 
-[BelleLife BLF-CG011 を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=BelleLife+BLF-CG011)
+[BelleLife BLF-CG011 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0DBT21N2L?tag=stocknotelife-22)
 
 ## 手挽きという選択肢
 
