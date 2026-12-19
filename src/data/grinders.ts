@@ -76,7 +76,7 @@ export const grinderModels: Record<string, GrinderModel> = {
     adjustment: "外ダイヤル 1回転90クリック、1クリック15ミクロン",
     weightGrams: 910,
     priceJpyHint: "公式サイト表示 ¥25,800（2026年10月26日閲覧。プレセール価格の記載。税の扱いと在庫は購入ページで確認）",
-    highlight: "レビューまとめです。運営者は使っていません。売り切れのため、購入ボタンは出していません。",
+    highlight: "レビューまとめです。運営者は使っていません。持っていない機種のため、購入ボタンは出していません。",
     reviewSlug: "timemore-chestnut-s5-pro",
     rakutenUrl: "",
     amazonUrl: "",
@@ -123,7 +123,7 @@ export const grinderModels: Record<string, GrinderModel> = {
     caveats: [
       "米国公式は、ゼロで刃のすき間が 0.075mm、ハンドルを押すとこすれることがある、と注記しています",
       "2026年11月4日の公式商品ページ本文では、重量の数字を確認できませんでした",
-      "購入ボタンの先は栗子 S3 の商品ページ（ASIN B0CMZCK9PR）です。商品名が栗子 S3 であることを確認してください",
+      "購入ボタンの先は栗子 S3 の商品ページです。商品名が栗子 S3 であることを確認してください",
     ],
   },
   /** EPEIOS: 比較対象は Essence Go のみ固定。価格・スペックは静的（公式 URL の定期同期なし・要更新時は手動で編集）。 */

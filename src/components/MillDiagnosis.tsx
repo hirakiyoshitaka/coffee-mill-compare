@@ -117,7 +117,7 @@ function DiagnosisResult({ answers, onRestart }: { answers: Answers; onRestart: 
         <>
           <p className="buy-note">購入リンク（広告）</p>
           <a className="buy-link" href={product.buy.href} target="_blank" rel={affiliateRel}>
-            Amazonで探す
+            {product.buy.href.includes("/s?") ? "Amazonで探す" : "Amazonで見る"}
             <small>広告</small>
             <span className="sr-only">（{product.name}・外部サイト）</span>
           </a>

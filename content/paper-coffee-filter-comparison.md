@@ -33,7 +33,7 @@ HARIO の V60 用ペーパーフィルター、02 サイズ、1〜4杯用、100�
 
 V60 の 02 サイズ用のペーパーフィルターです。1〜4杯用で、100枚入りです。
 
-[HARIO VCF-02-100W を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=HARIO+VCF-02-100W&tag=stocknotelife-22)
+[HARIO VCF-02-100W を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B001U7EOYA?tag=stocknotelife-22)
 
 ### カリタ KWF-185（ウェーブ 185専用・50枚）
 
@@ -45,7 +45,7 @@ V60 の 02 サイズ用のペーパーフィルターです。1〜4杯用で、1
 
 アバカのペーパーフィルターで、円すい形の 2〜4杯用です。
 
-[CAFEC AC4-100W を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=CAFEC+AC4-100W&tag=stocknotelife-22)
+[CAFEC AC4-100W を Amazon で見る（広告）](https://www.amazon.co.jp/s?k=CAFEC+AC4-100W&tag=stocknotelife-22)
 
 ## まとめ
 

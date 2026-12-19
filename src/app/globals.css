@@ -441,15 +441,23 @@ a.card-visual { display: block; color: inherit; text-decoration: none; }
 .buy-stack-primary .buy-link-secondary,
 .article-body .buy-stack-primary a.buy-link-secondary {
   min-height: 48px;
-  background: transparent;
-  border-color: var(--line);
-  color: var(--accent-dark);
+}
+.buy-stack-primary .buy-link-secondary.buy-link-rakuten,
+.article-body .buy-stack-primary a.buy-link-secondary[href*="rakuten.co.jp"] {
+  background: #bf0000;
+  border-color: #bf0000;
+  color: white;
+}
+.buy-stack-primary .buy-link-secondary.buy-link-amazon,
+.article-body .buy-stack-primary a.buy-link-secondary[href*="amazon.co.jp"] {
+  background: #c45500;
+  border-color: #c45500;
+  color: white;
 }
 .buy-stack-primary .buy-link-secondary:hover,
 .article-body .buy-stack-primary a.buy-link-secondary:hover {
-  background: var(--soft);
-  border-color: var(--accent-dark);
-  color: var(--accent-dark);
+  filter: brightness(0.92);
+  color: white;
 }
 .buy-stack-primary .buy-link:focus-visible {
   outline: 2px solid var(--accent-dark);
@@ -698,6 +706,20 @@ a.card-visual { display: block; color: inherit; text-decoration: none; }
   font-size: 16px;
   line-height: 1.7;
 }
+.article-body th:first-child,
+.article-body td:first-child {
+  white-space: nowrap;
+}
+.table-scroll::after {
+  content: "横にスクロールできます";
+  display: block;
+  padding: 6px 10px 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+@media (min-width: 720px) {
+  .table-scroll::after { display: none; }
+}
 .article-body th,
 .article-body td {
   padding: 0.75rem 0.9rem;
@@ -772,8 +794,9 @@ a.card-visual { display: block; color: inherit; text-decoration: none; }
 .home-hero {
   display: grid;
   gap: 20px;
-  padding-bottom: 32px;
+  padding-bottom: 20px;
 }
+.home-hero-pick { padding-top: 8px; padding-bottom: 28px; }
 .home-hero .hero-kicker { margin-bottom: 10px; letter-spacing: 0.1em; }
 .home-hero h1 {
   margin: 0 0 12px;
@@ -923,4 +946,100 @@ a.card-visual { display: block; color: inherit; text-decoration: none; }
 /* スマホの固定購入バーを出している間、本文とフッターが隠れないようにする */
 @media (max-width: 767px) {
   body.has-sticky-buy { padding-bottom: 72px; }
+}
+
+.home-pillars {
+  display: grid;
+  gap: 16px;
+  margin: 8px 0 28px;
+}
+.home-pillar {
+  padding: 22px 20px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+}
+.home-pillar-kicker {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.home-pillar h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-serif-jp), "Yu Mincho", serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.home-pillar h2 a { color: inherit; text-decoration: none; }
+.home-pillar h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.home-pillar p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
+.home-pillar-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 14px !important;
+}
+
+.author-box,
+.eval-policy {
+  margin: 28px 0;
+  padding: 22px 20px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.author-box-kicker {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.author-box h2,
+.eval-policy h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-serif-jp), "Yu Mincho", serif;
+  font-size: 22px;
+}
+.author-box ul { margin: 10px 0 0 1.2rem; }
+.author-box li { margin: 0.3rem 0; }
+.eval-policy { margin: 18px 0; padding: 16px 18px; }
+.eval-policy h2 { font-size: 18px; }
+.eval-policy p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
+
+.buy-link-amazon,
+.article-body a.buy-link[href*="amazon.co.jp"],
+.article-body a.buy-link[href*="amazon.com"] {
+  background: #c45500;
+  border-color: #c45500;
+}
+.buy-link-rakuten,
+.article-body a.buy-link[href*="rakuten.co.jp"] {
+  background: #bf0000;
+  border-color: #bf0000;
+}
+.buy-link-official,
+.article-body a.buy-link[href*="px.a8.net"] {
+  background: #2f6b4f;
+  border-color: #2f6b4f;
+}
+.buy-link-yahoo,
+.article-body a.buy-link[href*="shopping.yahoo.co.jp"] {
+  background: #5c4a3c;
+  border-color: #5c4a3c;
+}
+.buy-link-amazon:hover,
+.buy-link-rakuten:hover,
+.buy-link-official:hover,
+.buy-link-yahoo:hover,
+.article-body a.buy-link[href*="amazon.co.jp"]:hover,
+.article-body a.buy-link[href*="rakuten.co.jp"]:hover,
+.article-body a.buy-link[href*="px.a8.net"]:hover {
+  filter: brightness(0.92);
+}
+
+@media (min-width: 720px) {
+  .home-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 }

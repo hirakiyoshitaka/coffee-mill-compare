@@ -210,7 +210,7 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     ],
     articleHref: "/articles/1zpresso-hand-grinder-lineup/",
     articleLabel: "1Zpresso の選び方（K-Ultra の節）",
-    buy: { kind: "search", href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+K-Ultra" },
+    buy: { kind: "search", href: "https://www.amazon.co.jp/dp/B0CF8KW43N?tag=stocknotelife-22" },
   },
   "j-ultra": {
     id: "j-ultra",
@@ -226,14 +226,14 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     ],
     articleHref: "/articles/1zpresso-hand-grinder-lineup/",
     articleLabel: "1Zpresso の選び方（J-Ultra の節）",
-    buy: { kind: "search", href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+J-Ultra" },
+    buy: { kind: "search", href: "https://www.amazon.co.jp/dp/B0CMQNFZ1T?tag=stocknotelife-22" },
   },
   c40: {
     id: "c40",
     name: "コマンダンテ C40 MK4",
     voice: "review-summary",
     summary:
-      "レビューまとめです。運営者はコマンダンテ C40 を使っていません。回した感じも、手に取った重さも書いていません。公式ページから整理した内容だけです。比較記事には栗子 S5 Pro も出ます。この診断が勧めるのは C40 です。S5 Pro は売り切れのため候補にしていません。",
+      "レビューまとめです。運営者はコマンダンテ C40 を使っていません。回した感じも、手に取った重さも書いていません。公式ページから整理した内容だけです。比較記事には栗子 S5 Pro も出ます。この診断が勧めるのは C40 です。S5 Pro は運営者が持っていない機種のため、この診断の候補にしていません。",
     specs: [
       "商品ページは、ドイツ製で、刃は高窒素合金の Nitro Blade だと説明しています",
       "公式は、摩耗に強く、手入れが少ない、とも書いています",
@@ -245,13 +245,17 @@ export const diagnosisProducts: Record<ProductId, DiagnosisProduct> = {
     articleLabel: "コマンダンテ C40 と栗子 S5 Pro の比較",
     buy: {
       kind: "search",
-      href: "https://www.amazon.co.jp/s?tag=stocknotelife-22&k=%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%80%E3%83%B3%E3%83%86+C40",
+      href: "https://www.amazon.co.jp/dp/B07JQ4P976?tag=stocknotelife-22",
     },
   },
 };
 
 export function buyLinkNote(product: DiagnosisProduct): string {
-  if (product.buy.kind === "search") return searchNote;
+  if (product.buy.kind === "search") {
+    return product.buy.href.includes("/s?")
+      ? searchNote
+      : "在庫と価格は、開いた販売ページで確認してください。ボタンは、データに入っている購入リンクだけです。";
+  }
   return "在庫と価格は、開いた販売ページで確認してください。ボタンは、データに入っている購入リンクだけです。";
 }
 

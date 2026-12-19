@@ -1,6 +1,6 @@
 ---
 title: "1Zpressoの手挽きミルの選び方｜Q・X-Ultra・ZP6・K-Ultra・J-Ultraは誰向けか"
-description: "1Zpressoの手挽きを、旅行向けのQ、小さめの刃のX-Ultra、ドリップ向けのZP6、抽出をまたぐK-Ultra、エスプレッソ向けのJ-Ultraに分けます。数字は2026年10月31日に開いた公式ページの表示です。運営者は使っていません。円の価格は書いていません。"
+description: "1Zpressoの手挽きを、旅行向けのQ、小さめの刃のX-Ultra、ドリップ向けのZP6、抽出をまたぐK-Ultra、エスプレッソ向けのJ-Ultraに分けます。数字は2026年10月31日に開いた公式ページの表示です。公式情報のまとめです。円の価格は書いていません。"
 category: "mill"
 date: "2026-10-31"
 ---
@@ -80,11 +80,11 @@ J-Ultra は、公式が「1Zpressoでいちばん細かい」とする8ミクロ
 
 公式オンラインショップの表示は米ドルで、税別です。セールで数字が動きます。日本の円に直した定価は、この記事には書いていません。在庫と金額は、買うページで確認してください。
 
-[1Zpresso Q2 を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+Q2)
+[1Zpresso Q2 を Amazon で見る（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+Q2)
 
 [1Zpresso X-Ultra を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+X-Ultra)
 
-[1Zpresso ZP6 を Amazon で探す（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+ZP6)
+[1Zpresso ZP6 を Amazon で見る（広告）](https://www.amazon.co.jp/s?tag=stocknotelife-22&k=1Zpresso+ZP6)
 
 [1Zpresso K-UltraをAmazonで見る（広告）](https://www.amazon.co.jp/dp/B0CF8KW43N?tag=stocknotelife-22)
 

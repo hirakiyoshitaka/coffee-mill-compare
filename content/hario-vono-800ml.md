@@ -1,13 +1,13 @@
 ---
 title: "HARIO ヴォーノ 800mL｜細く注げるケトル"
-description: "HARIO ヴォーノ 800mL（VKBR-120-HSV）は、実用容量800mLの細口ドリップケトルです。直火・IH対応の仕様と、600mL・500mLとの比べ方をまとめます。レビューまとめです。運営者は使っていません。"
+description: "HARIO ヴォーノ 800mL（VKBR-120-HSV）は、実用容量800mLの細口ドリップケトルです。直火・IH対応の仕様と、600mL・500mLとの比べ方をまとめます。レビューまとめです。"
 category: "kettle"
 date: "2026-11-22"
 ---
 
 ハンドドリップでお湯を細く、狙った場所に注ぐには、細口のドリップケトルが欠かせません。HARIO ヴォーノ 800mL（VKBR-120-HSV）は、実用容量800mLの直火・IH対応の細口ケトルです。
 
-この記事はレビューまとめです。運営者は使っていません。
+この記事はレビューまとめです。
 
 ## 結論：迷ったら VKBR-120-HSV
 
@@ -34,7 +34,7 @@ date: "2026-11-22"
 | その他 | 食洗器使用可、フタを逆さに置けるフラットなフタツマミ |
 | 原産国 | 日本 |
 
-[HARIO VKBR-120-HSV を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=HARIO+VKBR-120-HSV&tag=stocknotelife-22)
+[HARIO VKBR-120-HSV を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0BWGXG5GN?tag=stocknotelife-22)
 
 ## 他の2点と比べた理由
 
@@ -42,13 +42,13 @@ date: "2026-11-22"
 
 同じヴォーノの600mLです。実用容量600mL、サイズはW295×D144×H130mm、口径77mmで、IH対応・日本製です。1杯ずつ淹れる人や、置き場所を小さくしたい人には600mLが合います。2〜3杯分をまとめて沸かすなら800mL、という分かれ方です。
 
-[HARIO VKBR-100-HSV を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=HARIO+VKBR-100-HSV&tag=stocknotelife-22)
+[HARIO VKBR-100-HSV を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0BWH58TG4?tag=stocknotelife-22)
 
 ### ヴォーノ 500mL（VKBR-70-HSV）
 
 同じヴォーノの500mLです。実用容量500mL、サイズはW255×D115×H140mm、口径71mmで、IHには対応していません。1杯分だけ沸かすなら500mLでも足りますが、IHのキッチンでは使えないので、熱源を確認してから選びます。
 
-[HARIO VKBR-70-HSV を Amazon で探す（広告）](https://www.amazon.co.jp/s?k=HARIO+VKBR-70-HSV&tag=stocknotelife-22)
+[HARIO VKBR-70-HSV を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0BW8Q4M26?tag=stocknotelife-22)
 
 温度を1℃単位で管理したい人は、温度調整付きの電気ケトルという選び方もあります。直火式と電気式の違いは[ドリップケトルの選び方](/articles/drip-kettle-guide/)にまとめています。
 

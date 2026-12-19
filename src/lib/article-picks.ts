@@ -184,7 +184,12 @@ function httpLinks(links: BuyLink[], locale: SiteLocale): BuyLink[] {
 
 function embedUrls(id: string, locale?: SiteLocale): string[] {
   const model = getModel(id);
-  if (model) return [model.amazonUrl, model.rakutenUrl, model.shopeeMyUrl, model.yahooUrl].filter((url): url is string => Boolean(url));
+  if (model) {
+    const urls = locale === "ja"
+      ? [model.amazonUrl, model.rakutenUrl, model.yahooUrl]
+      : [model.amazonUrl, model.rakutenUrl, model.shopeeMyUrl, model.yahooUrl];
+    return urls.filter((url): url is string => Boolean(url));
+  }
   const shop = getBeanShop(id);
   if (shop) {
     // 日本語以外のページでは A8 の URL を豆の店の埋め込み対象に含めない（国内のみ発送の店があるため）。

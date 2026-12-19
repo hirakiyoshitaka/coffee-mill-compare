@@ -51,7 +51,7 @@ S5 Pro の公式の推奨範囲は、エスプレッソ 0–2.0、モカ 1.0–3
 
 {{grinder:epeios-essence-go}}
 
-ふだんショットを挽くなら、[電動コーヒーミルの選び方](/articles/electric-coffee-grinder-guide/)へ。音と置き場所はそちらの基準です。手挽きと電動の手間の違いは[比較記事](/articles/hand-vs-electric-coffee-mill/)にあります。1Zpressoがエスプレッソ向けに置いている J-Ultra の公式の刻みは[1Zpressoの選び方](/articles/1zpresso-hand-grinder-lineup/)に、公開ページの数字だけを転記しています。運営者は使っていません。推奨クリック番号は、そちらの記事でも転記していません。
+ふだんショットを挽くなら、[電動コーヒーミルの選び方](/articles/electric-coffee-grinder-guide/)へ。音と置き場所はそちらの基準です。手挽きと電動の手間の違いは[比較記事](/articles/hand-vs-electric-coffee-mill/)にあります。1Zpressoがエスプレッソ向けに置いている J-Ultra の公式の刻みは[1Zpressoの選び方](/articles/1zpresso-hand-grinder-lineup/)に、公開ページの数字だけを転記しています。公式情報のまとめです。推奨クリック番号は、そちらの記事でも転記していません。
 
 [1Zpresso J-Ultra を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0CKYDV932?tag=stocknotelife-22)
 

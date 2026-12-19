@@ -1,6 +1,6 @@
 ---
-title: "手挽きミルで迷ったら見る3台｜ふだん使う1位から"
-description: "58歳の会社員である運営者が、ゆったりした朝のコーヒーのために選んだ手挽きの順です。1位はタイムモア栗子 S3、2位はエペイオス Essence Go、3位はコマンダンテ C40。C40は使っておらず、レビューまとめです。栗子 S5 Pro も使っていません。価格は目安です。"
+title: "手挽きコーヒーミル おすすめ｜タイムモア S3 と Essence Go を先に見る"
+description: "手挽きコーヒーミル おすすめの順番です。1位は運営者がふだん使うタイムモア栗子 S3、2位はエペイオス Essence Go。3位のコマンダンテ C40 は公式仕様の比較です。価格は目安です。"
 category: "mill"
 date: "2026-10-26"
 ---
@@ -9,13 +9,15 @@ date: "2026-10-26"
 <h2>おすすめ結論</h2>
 <ul>
 <li><strong>総合のおすすめ</strong>：タイムモア栗子 S3。運営者がふだん使っている1位です（1回に約30g、2〜3杯分）</li>
-<li><strong>価格を抑えた選択</strong>：エペイオス Essence Go。公式の定価が¥23,100（税込）と決まっている1台です。実感は「とにかく軽く回る」</li>
-<li><strong>上の1台</strong>：コマンダンテ C40 MK4。ドイツ製で、刃は Nitro Blade。運営者は使っておらず、レビューまとめです</li>
+<li><strong>軽く回る選択</strong>：エペイオス Essence Go。公式の定価は¥23,100（税込）です。実感は「とにかく軽く回る」</li>
+<li><strong>上の1台</strong>：コマンダンテ C40 MK4。ドイツ製で、刃は Nitro Blade。公式仕様と公開レビューの比較です</li>
 </ul>
 <div class="cta-after-table">
 <a href="https://www.amazon.co.jp/dp/B0CMZCK9PR?tag=stocknotelife-22" class="buy-link">タイムモア 栗子 S3 を Amazon で見る（広告）</a>
 <a href="https://www.amazon.co.jp/dp/B0D3PZHGBX?tag=stocknotelife-22" class="buy-link">エペイオス Essence Go を Amazon で見る（広告）</a>
 <a href="https://www.amazon.co.jp/dp/B07JQ4P976?tag=stocknotelife-22" class="buy-link">コマンダンテ C40 MK4 を Amazon で見る（広告）</a>
+<a href="https://hb.afl.rakuten.co.jp/ichiba/58d84d03.7b0724e9.58d84d04.7cac0326/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftimemore%2Fs3%2F&amp;link_type=picttext&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" class="buy-link">タイムモア 栗子 S3 を楽天市場で見る（広告）</a>
+<a href="https://hb.afl.rakuten.co.jp/ichiba/58d84e37.d92dccda.58d84e38.b6bc4022/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fepeios-official%2Fbg003abjp1%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" class="buy-link">エペイオス Essence Go を楽天市場で見る（広告）</a>
 </div>
 </aside>
 
@@ -29,15 +31,15 @@ date: "2026-10-26"
 
 1. タイムモア栗子 S3。ふだん使っている1位です。1回に約30g、2〜3杯分です
 2. エペイオス Essence Go。私も持っている2位です。実感は「とにかく軽く回る」
-3. コマンダンテ C40 MK4。デザインと高級感で名前を残している3位です。私は使っていません
+3. コマンダンテ C40 MK4。デザインと高級感で名前を残している3位です。公式仕様の比較です
 
-点数をつけて競わせた順位ではありません。価格は目安です。抽出方法ごとの挽き目は[コーヒーの挽き目（粒度）の選び方](/articles/coffee-grind-size-guide/)です。モカやエスプレッソまで手挽きで見る場合は[エスプレッソ・モカポット向け手挽きミルの選び方](/articles/hand-mill-espresso-moka/)です。C40 と栗子 S5 Pro の仕様の違いは[比較記事](/articles/comandante-c40-vs-timemore/)です。栗子 S5 Pro は使っていません。
+点数をつけて競わせた順位ではありません。価格は目安です。抽出方法ごとの挽き目は[コーヒーの挽き目（粒度）の選び方](/articles/coffee-grind-size-guide/)です。モカやエスプレッソまで手挽きで見る場合は[エスプレッソ・モカポット向け手挽きミルの選び方](/articles/hand-mill-espresso-moka/)です。C40 と栗子 S5 Pro の仕様の違いは[比較記事](/articles/comandante-c40-vs-timemore/)です。
 
 | 順位 | 機種 | 私の位置づけ | 価格の目安 |
 | --- | --- | --- | --- |
 | 1位 | 栗子 S3 | ふだん使っている。1回に約30g、2〜3杯分 | 円の定価は写していません。2026年11月4日、Amazon.co.jp の商品ページで在庫を確認 |
 | 2位 | エペイオス Essence Go | 実感は「とにかく軽く回る」。分解してケースへ、は公式の説明 | ¥23,100（税込・公式掲載を基準としたサイト内固定値／改定は手動更新） |
-| 3位 | コマンダンテ C40 MK4 | レビューまとめ。私は使っていません | 2026年10月31日に開いた公式商品ページでは、円価格を確認していません |
+| 3位 | コマンダンテ C40 MK4 | 公式仕様の比較 | 2026年10月31日に開いた公式商品ページでは、円価格を確認していません |
 
 朝をゆっくり始めたい人には、まず1位を見てほしいです。2位は、軽い力で回るもう一台です。3位は、使った感想ではなく、公式の説明を短くまとめたものです。
 
@@ -47,7 +49,7 @@ date: "2026-10-26"
 
 {{grinder:timemore-chestnut-s3}}
 
-栗子 S5 Pro は使っていません。仕様と公開レビューのまとめは[栗子 S5 Pro のレビューまとめ](/articles/timemore-chestnut-s5-pro/)です。
+栗子 S5 Pro は運営者が持っていない機種のため、購入ボタンは出していません。仕様のまとめは[栗子 S5 Pro のレビューまとめ](/articles/timemore-chestnut-s5-pro/)です。
 
 ## 2位 エペイオス Essence Go
 
@@ -61,7 +63,7 @@ date: "2026-10-26"
 
 ## 3位 コマンダンテ C40｜レビューまとめ
 
-私はコマンダンテ C40 を使っていません。回した感じも、手に取った重さも、ここには書きません。デザインと高級感で3位に名前を残しているので、公式ページからこのサイトが整理した内容だけをまとめます。
+コマンダンテ C40 は、公式ページからこのサイトが整理した内容だけをまとめます。回した感じも、手に取った重さも書いていません。
 
 - 商品ページは、ドイツ製で、刃は高窒素合金の Nitro Blade だと説明しています。公式は、摩耗に強く、手入れが少ない、とも書いています
 - 調整は底の三つ足ダイヤルです。刃が触れる位置をゼロにして、開いたクリック数を数えます。数字のリングは、公式の説明にはありません
@@ -73,7 +75,7 @@ date: "2026-10-26"
 
 [コマンダンテ C40 MK4 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B07JQ4P976?tag=stocknotelife-22)
 
-検索結果には別の型番が混ざります。MK4 の Nitro Blade かを、商品名で確認してください。
+商品名が C40 MK4 の Nitro Blade かを、購入ページで確認してください。
 
 <div class="buy-stack">
 <p class="buy-note">購入リンク（広告）</p>
