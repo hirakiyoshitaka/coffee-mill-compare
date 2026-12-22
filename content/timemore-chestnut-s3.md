@@ -66,6 +66,16 @@ date: "2026-11-04"
 
 [タイムモア 栗子 S3 を Amazon で見る（広告）](https://www.amazon.co.jp/dp/B0CMZCK9PR?tag=stocknotelife-22)
 
+## S3 で最初に挽く豆に迷ったら
+
+運営者はこの栗子 S3 で、ふだん1回約30g（2〜3杯分）を挽いています。豆は **珈琲きゃろっとの定期便を約1年続けました**（見積もりで1杯あたり約90〜110円・店の公表価格ではありません）。
+
+まずは口コミを読んで、自分の飲み方に合うか確かめてみてください。
+
+- [珈琲きゃろっとの評判は？定期便を約1年続けた口コミ](/articles/coffee-carrot-review/)
+- [手挽きミルが届いたあとに頼む最初の一袋](/articles/first-beans-after-hand-mill/)
+- [珈琲きゃろっとのお試しセットを見る（広告・外部サイト）](https://px.a8.net/svt/ejp?a8mat=4BEQHR+383LAA+2CG0+5YJRM)
+
 ## あわせて読みたい
 
 - [タイムモア 栗子 S3 と Essence Go を比べる](/articles/timemore-chestnut-s3-vs-epeios-essence-go/)（両方を持つ運営者の選び方）
